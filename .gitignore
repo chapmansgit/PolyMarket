@@ -1,0 +1,13 @@
+# Data files — too large and contain market data
+disputes_raw.json
+disputes_classified.json
+
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
